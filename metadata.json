@@ -1,0 +1,6 @@
+{
+  "name": "PageFlow - Đăng bài & Reels đa Fanpage Facebook",
+  "description": "Công cụ đăng video, nội dung, nút CTA và Reels lên nhiều Fanpage Facebook cùng lúc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
